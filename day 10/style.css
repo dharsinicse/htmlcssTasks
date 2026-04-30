@@ -1,0 +1,65 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+.navbar-brand{
+    font-size: 24px;
+}
+
+.navbar .nav-link{
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+.navbar .nav-link:hover{
+    color: #198754;
+}
+
+section h1{
+    color: #1f2937;
+}
+
+section p{
+    color: #555;
+}
+
+section img{
+    border-radius: 10px;
+}
+
+.features h4{
+    margin-bottom: 15px;
+}
+
+.features p{
+    color: #666;
+}
+
+.card{
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card p{
+    font-style: italic;
+}
+
+.btn-success{
+    padding: 10px 25px;
+    font-weight: 500;
+}
+
+.cta{
+    background: #f8f9fa;
+}
+
+footer{
+    margin-top: 40px;
+    font-size: 14px;
+}

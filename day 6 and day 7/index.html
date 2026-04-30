@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="header container-fluid">
+    <div class="row align-items-center">
+      <div class="col-3 col-md-2">
+        <img src="logo.png" class="youtube-logo" alt="YouTube Logo">
+      </div>
+
+      <div class="col-6 col-md-7">
+        <form class="search-bar">
+          <input class="search-input" type="search" placeholder="Search">
+          <button class="search-btn">
+            <img src="magnify.svg">
+          </button>
+        </form>
+      </div>
+
+      <div class="col-3 col-md-3 menu-icons d-flex justify-content-end gap-3">
+        <img src="video-plus.svg">
+        <img src="apps.svg">
+        <img src="bell.svg">
+        <img class="menu-channel-icon" src="https://unsplash.it/36/36?gravity=center">
+      </div>
+    </div>
+  </header>
+
+  <div class="categories container-fluid">
+    <div class="category-section">
+      <button class="category active">All</button>
+      <button class="category">Music</button>
+      <button class="category">HTML CSS</button>
+      <button class="category">Podcasts</button>
+      <button class="category">Live</button>
+      <button class="category">Recently uploaded</button>
+    </div>
+  </div>
+
+  <div class="videos container-fluid">
+    <section class="video-section">
+      <div class="row g-4">
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="22:24">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Cooking Hacks</a>
+                <a href="#" class="video-channel-name">KitchenPro</a>
+                <div class="video-metadata">
+                  <span>128K views</span> • 
+                  <span>1 year ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="27:17">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Glow Up Skin Care</a>
+                <a href="#" class="video-channel-name">BeautyBuzz</a>
+                <div class="video-metadata">
+                  <span>8.1K views</span> •
+                  <span>18 hours ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="15:02">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">DIY Paper Crafts</a>
+                <a href="#" class="video-channel-name">CraftyCorner</a>
+                <div class="video-metadata">
+                  <span>371K views</span> •
+                  <span>5 months ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="31:09">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Book Review: Best Sellers</a>
+                <a href="#" class="video-channel-name">BookShow</a>
+                <div class="video-metadata">
+                  <span>264K views</span> •
+                  <span>7 days ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="08:26">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Morning Routine</a>
+                <a href="#" class="video-channel-name">KK Vlogzz</a>
+                <div class="video-metadata">
+                  <span>740K views</span> •
+                  <span>2 months ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="19:57">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Dog Training Tips</a>
+                <a href="#" class="video-channel-name">PawsomePets</a>
+                <div class="video-metadata">
+                  <span>110K views</span> •
+                  <span>3 weeks ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="video-section my-4">
+      <h2 class="video-section-title">
+        Recommended
+      </h2>
+
+      <div class="row g-4">
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="40:02">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Learn Guitar in 30 Days</a>
+                <a href="#" class="video-channel-name">GuitarGroove</a>
+                <div class="video-metadata">
+                  <span>51K views</span> •
+                  <span>18 hours ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="10:43">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Morning Workout</a>
+                <a href="#" class="video-channel-name">FitYou</a>
+                <div class="video-metadata">
+                  <span>997K views</span> •
+                  <span>5 days ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="14:25">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Travel India</a>
+                <a href="#" class="video-channel-name">WanderLust</a>
+                <div class="video-metadata">
+                  <span>10K views</span> •
+                  <span>1 week ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="43:17">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Indian Wedding Fashion</a>
+                <a href="#" class="video-channel-name">iFashion</a>
+                <div class="video-metadata">
+                  <span>99K views</span> •
+                  <span>3 days ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="9:08">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Upcycled Home Decor</a>
+                <a href="#" class="video-channel-name">CraftyHands</a>
+                <div class="video-metadata">
+                  <span>48K views</span> •
+                  <span>1 day ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="video-container">
+            <a href="#" class="thumbnail" data-duration="13:38">
+              <img class="thumbnail-image" src="http://unsplash.it/250/150?gravity=center">
+            </a>
+            <div class="video-bottom-section">
+              <a href="#">
+                <img class="channel-icon" src="http://unsplash.it/36/36?gravity=center">
+              </a>
+              <div class="video-details">
+                <a href="#" class="video-title">Get Ready With Me</a>
+                <a href="#" class="video-channel-name">GleamYou</a>
+                <div class="video-metadata">
+                  <span>11K views</span> •
+                  <span>3 days ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+  </div>
+  
+</body>
+</html>
